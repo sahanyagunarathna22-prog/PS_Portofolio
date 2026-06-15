@@ -1,0 +1,232 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Poppins,sans-serif;
+}
+
+body{
+    background:#FFF8D6;
+    color:#333;
+    line-height:1.7;
+}
+
+/* Hero Section */
+
+.hero{
+    height:320px;
+    background:
+    linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+    url('https://i.pinimg.com/736x/cd/5d/40/cd5d400c39e3891914066593b96d610c.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#fff;
+    text-align:center;
+    height: 320px;
+}
+
+.hero h1{
+    font-size:3rem;
+    letter-spacing:1px;
+}
+
+/* Sections */
+
+section{
+    max-width:1100px;
+    margin:30px auto;
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+h2{
+    color:#1E3A5F;
+    margin-bottom:20px;
+    text-align:center;
+}
+
+p{
+    text-align:justify;
+}
+
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.card{
+    text-align:center;
+    padding:25px;
+    background:#fff8e8;
+    border-radius:15px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card i{
+    font-size:40px;
+    color:#F57C00;
+    margin-bottom:15px;
+}
+
+.card h3{
+    margin-bottom:10px;
+    color:#1E3A5F;
+}
+
+
+/* Process Timeline */
+
+.steps{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:15px;
+    margin-top:20px;
+}
+
+.steps div{
+    background:#F57C00;
+    color:#fff;
+    padding:15px 25px;
+    border-radius:12px;
+    font-weight:bold;
+    transition:.3s;
+}
+.outcomes{
+    display:grid;
+    gap:15px;
+}
+
+.outcome{
+    background:rgb(255, 247, 2);
+    padding:18px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+.outcome span{
+    color:green;
+    font-weight:bold;
+    margin-right:10px;
+}
+
+.steps div:hover{
+    transform:scale(1.05);
+}
+
+.image-section{
+    text-align:center;
+}
+
+.image-section img{
+    width:100%;
+    max-width:900px;
+    border-radius:20px;
+    box-shadow:0 5px 20px rgba(0,0,0,.15);
+    background-color: #FFF8D6;
+}
+
+/* Reflection */
+
+.reflection p{
+    font-size:1.05rem;
+}
+
+/* Skills */
+
+.badges{
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    justify-content:center;
+}
+
+.badges span{
+    background:#1E3A5F;
+    color:#fff;
+    padding:12px 18px;
+    border-radius:25px;
+    font-size:15px;
+    transition:.3s;
+}
+
+.badges span:hover{
+    background:#F57C00;
+}
+
+/* Back Button */
+
+.back{
+    text-align:center;
+    margin:30px;
+}
+
+.back a{
+    text-decoration:none;
+    background:#F57C00;
+    color:white;
+    padding:12px 20px;
+    border-radius:25px;
+    transition:.3s;
+}
+
+.back a:hover{
+    background:#d96b00;
+}
+
+/* Reveal Animation */
+
+.reveal{
+    opacity:0;
+    transform:translateY(30px);
+    transition:.8s;
+}
+
+.reveal.active{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* Mobile */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:2.2rem;
+}
+
+section{
+    padding:25px;
+}
+
+.cards{
+    grid-template-columns:1fr;
+}
+
+section img{
+    width:100%;
+}
+
+.steps{
+    flex-direction:column;
+    align-items:center;
+}
+
+.steps div{
+    width:90%;
+    text-align:center;
+}
+
+}

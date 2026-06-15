@@ -1,0 +1,265 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#FFF8D6;
+color:#333;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:100vh;
+background:url("https://i.pinimg.com/1200x/b9/11/be/b911be1f1dd5888a44388cd5dc100764.jpg");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+
+color:white;
+padding:20px;
+
+}
+
+.hero-content h1{
+font-size:3rem;
+color:#deff9b;
+text-transform:uppercase;
+letter-spacing:1px;
+line-height:1.5;
+margin-bottom:30px;
+text-shadow:2px 2px 10px rgba(0,0,0,0.3);
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:14px 35px;
+background:#F57C00;
+color:white;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#E65100;
+transform:translateY(-3px);
+}
+
+/* ABOUT SECTION */
+
+.about{
+background:white;
+margin:60px auto;
+max-width:1200px;
+padding:70px 10%;
+border-radius:25px;
+text-align:center;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.about h2{
+font-size:2.5rem;
+color:#1E3A5F;
+margin-bottom:25px;
+}
+
+.about p{
+max-width:900px;
+margin:auto;
+line-height:1.9;
+font-size:1.05rem;
+}
+
+/* LECTURE SECTION */
+
+#lectures{
+padding:40px 8% 80px;
+}
+
+.section-title{
+text-align:center;
+font-size:2.8rem;
+color:#1E3A5F;
+margin-bottom:50px;
+}
+
+.lecture-container{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:30px;
+}
+
+/* CARDS */
+
+.card{
+background:white;
+padding:35px 25px;
+border-radius:20px;
+text-align:center;
+border-top:6px solid #FFD54F;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card i{
+font-size:45px;
+margin-bottom:20px;
+}
+
+.card h3{
+color:#1E3A5F;
+margin-bottom:10px;
+}
+
+.card p{
+margin-bottom:25px;
+color:#555;
+}
+
+.card a{
+text-decoration:none;
+color:white;
+background:#1E3A5F;
+padding:10px 22px;
+border-radius:30px;
+transition:0.3s;
+}
+
+.card a:hover
+
+/* ICON COLORS */
+
+.fa-briefcase{
+color:#2563eb;
+}
+
+.fa-brain{
+color:#8b5cf6;
+}
+
+.fa-file-lines{
+color:#f59e0b;
+}
+
+.fa-file-signature{
+color:#10b981;
+}
+
+.fa-user-tie{
+color:#ef4444;
+}
+
+.fa-envelope{
+color:#06b6d4;
+}
+
+.fa-utensils{
+color:#f97316;
+}
+
+.fa-user-check{
+color:#ec4899;
+}
+
+.fa-handshake{
+color:#14b8a6;
+}
+
+.fa-scale-balanced{
+color:#6366f1;
+}
+
+.fa-diagram-project{
+color:#059669;
+}
+
+/* REFLECTION */
+
+.reflection{
+background:white;
+margin:60px auto;
+max-width:1200px;
+padding:70px 10%;
+border-radius:25px;
+text-align:center;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+.reflection h2{
+color:#1E3A5F;
+font-size:2.5rem;
+margin-bottom:25px;
+}
+
+.reflection p{
+max-width:900px;
+margin:auto;
+line-height:1.9;
+}
+
+/* FOOTER */
+
+footer{
+background:#1E3A5F;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:50px;
+}
+
+/* ANIMATIONS */
+
+.hidden{
+opacity:0;
+transform:translateY(50px);
+}
+
+.show{
+opacity:1;
+transform:translateY(0);
+transition:all 1s ease;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero-content h1{
+    font-size:2.3rem;
+}
+
+.section-title{
+    font-size:2rem;
+}
+
+.about h2,
+.reflection h2{
+    font-size:2rem;
+}
+
+.lecture-container{
+    grid-template-columns:1fr;
+}
+
+}
